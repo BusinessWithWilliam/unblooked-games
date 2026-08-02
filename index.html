@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Unblooked Games</title>
+<link rel="icon" href="./brand-logo.svg"/>
+<style>
+  :root{ --bg:#0a0a0f; --panel:#14141c; --line:#2a2a3a; --text:#ececf2; --muted:#9a9ab0; --accent:#6366f1; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; height:100%; background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; }
+  a{ color:inherit; text-decoration:none; }
+  header{ position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:20px;
+    padding:0 16px; height:56px; background:rgba(10,10,15,.85); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line); }
+  .brand{ display:flex; align-items:center; gap:9px; font-weight:800; font-size:18px; }
+  .brand img{ width:26px; height:26px; border-radius:6px; }
+  nav{ display:flex; gap:4px; }
+  nav button{ background:none; border:0; color:var(--muted); font:inherit; font-weight:600;
+    padding:7px 13px; border-radius:8px; cursor:pointer; }
+  nav button.active,nav button:hover{ color:#fff; background:rgba(255,255,255,.08); }
+  main{ max-width:1100px; margin:0 auto; padding:22px 16px 60px; }
+  h1{ font-size:26px; margin:6px 0 16px; }
+  .search{ width:100%; max-width:360px; margin-bottom:20px; padding:10px 13px; border-radius:10px;
+    border:1px solid var(--line); background:var(--panel); color:var(--text); font:inherit; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:14px; }
+  .card{ border:1px solid var(--line); border-radius:12px; overflow:hidden; cursor:pointer;
+    transition:transform .12s, border-color .12s; }
+  .card:hover{ transform:translateY(-2px); border-color:#4a4a63; }
+  .thumb{ aspect-ratio:16/10; display:flex; align-items:center; justify-content:center;
+    font-size:26px; font-weight:900; color:#fff; text-shadow:0 1px 3px rgba(0,0,0,.4); }
+  .card .title{ padding:9px 10px; font-size:13px; font-weight:600; white-space:nowrap;
+    overflow:hidden; text-overflow:ellipsis; }
+  .hidden{ display:none; }
+  /* player */
+  .back{ color:var(--muted); font-weight:600; cursor:pointer; display:inline-block; margin-bottom:10px; }
+  .frameWrap{ background:#000; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .frameWrap iframe{ display:block; width:100%; height:72vh; border:0; }
+  .frameWrap:fullscreen iframe{ height:100vh; }
+  .btn{ display:inline-block; margin-top:12px; background:var(--accent); color:#fff; border:0;
+    font:inherit; font-weight:700; padding:10px 22px; border-radius:10px; cursor:pointer; }
+  .btn:hover{ background:#7376f0; }
+  .cards-tools{ display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; }
+  .tool{ border:1px solid var(--line); border-radius:12px; padding:15px; }
+  .tool h3{ margin:0 0 5px; font-size:15px; }
+  .tool p{ margin:0; color:var(--muted); font-size:13px; }
+  .muted{ color:var(--muted); }
+  .chatFrame{ width:100%; height:74vh; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+  .notice{ border:1px dashed var(--line); border-radius:12px; padding:22px; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="./brand-logo.svg" alt=""/>Unblooked Games</div>
+  <nav>
+    <button data-view="games" class="active">Games</button>
+    <button data-view="study">Study Tools</button>
+    <button data-view="chat">AI Chat</button>
+  </nav>
+</header>
+
+<main>
+  <!-- GAMES LIST -->
+  <section id="view-games">
+    <h1>Games</h1>
+    <input id="search" class="search" placeholder="Search games…" autocomplete="off"/>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <!-- GAME PLAYER -->
+  <section id="view-play" class="hidden">
+    <span class="back" id="backBtn">← All games</span>
+    <h1 id="playTitle"></h1>
+    <div class="frameWrap" id="frameWrap"><iframe id="gameFrame" title="game"
+       sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-fullscreen allow-popups"
+       referrerpolicy="no-referrer" allow="autoplay; fullscreen; gamepad"></iframe></div>
+    <div><button class="btn" id="fsBtn">⛶ Fullscreen</button></div>
+  </section>
+
+  <!-- STUDY -->
+  <section id="view-study" class="hidden">
+    <h1>Study Tools</h1>
+    <div class="cards-tools">
+      <a class="tool" href="https://www.desmos.com/calculator" target="_blank" rel="noopener"><h3>Desmos Graphing Calculator</h3><p>Free online graphing calculator.</p></a>
+      <a class="tool" href="https://www.wolframalpha.com/" target="_blank" rel="noopener"><h3>Wolfram Alpha</h3><p>Computational answers across subjects.</p></a>
+      <a class="tool" href="https://www.citationmachine.net/" target="_blank" rel="noopener"><h3>Citation Machine</h3><p>Generate MLA / APA / Chicago citations.</p></a>
+    </div>
+  </section>
+
+  <!-- CHAT -->
+  <section id="view-chat" class="hidden">
+    <h1>AI Chat</h1>
+    <div id="chatMount"></div>
+  </section>
+</main>
+
+<script>
+  // Chat is served by a Google Apps Script web app (unblocked at school).
+  // Paste the deployed /exec URL here once created:
+  const CHAT_URL = "";
+
+  const views = ["games","play","study","chat"];
+  function show(v){
+    views.forEach(x=>document.getElementById("view-"+x).classList.toggle("hidden", x!==v));
+    document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active", b.dataset.view===v));
+    if(v==="chat") mountChat();
+  }
+  document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>show(b.dataset.view));
+
+  function grad(seed){ let h=0; for(let i=0;i<seed.length;i++) h=(h*31+seed.charCodeAt(i))%360;
+    return `linear-gradient(135deg,hsl(${h} 65% 55%),hsl(${(h+40)%360} 70% 45%))`; }
+  function initials(t){ return (t.replace(/[^a-z0-9]/gi,"").slice(0,2).toUpperCase())||"?"; }
+
+  let GAMES=[];
+  const grid=document.getElementById("grid");
+  function renderGrid(list){
+    grid.innerHTML="";
+    list.forEach(g=>{
+      const c=document.createElement("div"); c.className="card";
+      c.innerHTML=`<div class="thumb" style="background:${grad(g.slug)}">${initials(g.title)}</div>`+
+                  `<div class="title">${g.title}</div>`;
+      c.onclick=()=>playGame(g); grid.appendChild(c);
+    });
+  }
+  document.getElementById("search").oninput=e=>{
+    const q=e.target.value.trim().toLowerCase();
+    renderGrid(q? GAMES.filter(g=>g.title.toLowerCase().includes(q)) : GAMES);
+  };
+
+  const gameFrame=document.getElementById("gameFrame");
+  function playGame(g){
+    document.getElementById("playTitle").textContent=g.title;
+    gameFrame.src="./games/"+g.slug+"/index.html";
+    show("play");
+  }
+  document.getElementById("backBtn").onclick=()=>{ gameFrame.src="about:blank"; show("games"); };
+  document.getElementById("fsBtn").onclick=async()=>{
+    const el=document.getElementById("frameWrap");
+    try{ document.fullscreenElement? await document.exitFullscreen() : await el.requestFullscreen(); }catch(e){}
+  };
+
+  let chatMounted=false;
+  function mountChat(){
+    if(chatMounted) return; chatMounted=true;
+    const m=document.getElementById("chatMount");
+    if(CHAT_URL){
+      m.innerHTML=`<iframe class="chatFrame" src="${CHAT_URL}" title="AI Chat"></iframe>`;
+    }else{
+      m.innerHTML=`<div class="notice">AI Chat is being set up. Check back soon.</div>`;
+    }
+  }
+
+  fetch("./games.json").then(r=>r.json()).then(d=>{ GAMES=d; renderGrid(GAMES); })
+    .catch(()=>{ grid.innerHTML='<p class="muted">Could not load games.</p>'; });
+</script>
+</body>
+</html>
