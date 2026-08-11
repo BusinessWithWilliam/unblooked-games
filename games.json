@@ -1,1 +1,1398 @@
-[{"slug": "3dash-level-editor", "title": "3dash level editor"}, {"slug": "456-challenge", "title": "456 Challenge"}, {"slug": "67-clicker", "title": "67 Clicker"}, {"slug": "99-nights-in-the-forest", "title": "99 Nights in the Forest"}, {"slug": "99-nights-online", "title": "99 Nights Online"}, {"slug": "archers", "title": "Archers"}, {"slug": "archers-heroes", "title": "Archers Heroes"}, {"slug": "b-strs", "title": "B. STRS"}, {"slug": "bank-breakout-2", "title": "Bank Breakout 2"}, {"slug": "battle-football", "title": "Battle Football"}, {"slug": "blob-eater", "title": "Blob Eater"}, {"slug": "block-blast", "title": "Block Blast!"}, {"slug": "brainrot-online", "title": "Brainrot Online"}, {"slug": "break-it-all", "title": "Break It All"}, {"slug": "build-an-army", "title": "Build an Army"}, {"slug": "bus-simulator", "title": "Bus Simulator"}, {"slug": "call-of-battle", "title": "Call of Battle"}, {"slug": "car-vs-police", "title": "Car vs Police!"}, {"slug": "cart-ride", "title": "Cart Ride"}, {"slug": "case-battle", "title": "Case-Battle"}, {"slug": "cheese-chompers", "title": "Cheese Chompers"}, {"slug": "chicken", "title": "Chicken"}, {"slug": "chicken-royale", "title": "Chicken Royale"}, {"slug": "classric-baldis-basics", "title": "Classric Baldi's Basics"}, {"slug": "classroom-center", "title": "Classroom Center"}, {"slug": "climb-hard", "title": "Climb Hard"}, {"slug": "color-puzzle", "title": "Color Puzzle"}, {"slug": "crazy-crash-landing", "title": "Crazy Crash Landing"}, {"slug": "cs-1-6", "title": "CS 1.6"}, {"slug": "cs-2-surf", "title": "CS 2 Surf"}, {"slug": "dash-io", "title": "Dash.io"}, {"slug": "diep-io", "title": "Diep io"}, {"slug": "dig-out-of-prison", "title": "Dig out of Prison"}, {"slug": "doblox", "title": "Doblox"}, {"slug": "doblox-2", "title": "Doblox 2"}, {"slug": "drift-ru", "title": "Drift RU"}, {"slug": "dune-dash", "title": "Dune Dash"}, {"slug": "elytra-coming", "title": "Elytra Coming!"}, {"slug": "escape-school", "title": "Escape School"}, {"slug": "extreme-battle-g", "title": "Extreme Battle.G"}, {"slug": "fast-runner", "title": "Fast Runner"}, {"slug": "fnf-3d", "title": "FNF 3D"}, {"slug": "fnf-shooter", "title": "FNF Shooter"}, {"slug": "football-blast", "title": "Football Blast"}, {"slug": "forest-survival", "title": "Forest Survival"}, {"slug": "fortzonna", "title": "Fortzonna"}, {"slug": "fragzone", "title": "Fragzone"}, {"slug": "renny", "title": "Granny"}, {"slug": "granny-2", "title": "Granny 2"}, {"slug": "granny-3", "title": "Granny 3"}, {"slug": "granny-creepy-house", "title": "Granny Creepy House"}, {"slug": "granny-nightmare", "title": "Granny Nightmare"}, {"slug": "granny-online", "title": "Granny Online"}, {"slug": "granny-vs-the-baby-in-yellow", "title": "Granny vs The Baby in Yellow"}, {"slug": "grow-a-garden", "title": "Grow a garden"}, {"slug": "gta", "title": "Gta"}, {"slug": "gta-mods", "title": "Gta Mods"}, {"slug": "hole-battle", "title": "Hole Battle"}, {"slug": "kart-bros", "title": "Kart Bros"}, {"slug": "katnap-survival", "title": "Katnap Survival"}, {"slug": "keyboard-escape", "title": "Keyboard Escape"}, {"slug": "ks2-teams", "title": "Ks2 Teams"}, {"slug": "level-2", "title": "level 2"}, {"slug": "lobby-battle", "title": "Lobby Battle"}, {"slug": "melon-playground", "title": "Melon Playground"}, {"slug": "mr-dude", "title": "Mr.Dude"}, {"slug": "ninja-parkour", "title": "Ninja Parkour"}, {"slug": "noobik-swing", "title": "Noobik Swing"}, {"slug": "obby", "title": "Obby"}, {"slug": "obby-99-will-lose", "title": "Obby %99 will lose"}, {"slug": "obby-ambot", "title": "Obby A!mBOT"}, {"slug": "obby-faster", "title": "Obby Faster"}, {"slug": "obby-swing-for-brainrots", "title": "Obby: Swing for brainrots"}, {"slug": "only-up", "title": "Only Up!"}, {"slug": "picnic-with-granny", "title": "Picnic with Granny"}, {"slug": "pixel-gun", "title": "Pixel Gun"}, {"slug": "survival-race", "title": "Race"}, {"slug": "race-2", "title": "Race 2"}, {"slug": "rainbow-tower", "title": "Rainbow Tower"}, {"slug": "real-kart", "title": "Real Kart"}, {"slug": "real-pool-3d", "title": "Real Pool 3D"}, {"slug": "realistic-car-crash", "title": "Realistic Car Crash"}, {"slug": "red-sniper", "title": "Red Sniper"}, {"slug": "red-vs-blue", "title": "Red vs Blue"}, {"slug": "red-vs-blue-3", "title": "Red vs Blue - 3"}, {"slug": "red-vs-blue-2", "title": "Red vs Blue 2"}, {"slug": "robby-blocks", "title": "Robby Blocks"}, {"slug": "rocketgoal-io", "title": "RocketGoal.io"}, {"slug": "sandbox", "title": "Sandbox"}, {"slug": "santy-is-home", "title": "Santy is Home"}, {"slug": "scary-shawarma-kiosk", "title": "Scary Shawarma Kiosk"}, {"slug": "schoolboy-escape", "title": "Schoolboy Escape"}, {"slug": "shrek-escape-from-the-swamp", "title": "Shrek ESCAPE from the Swamp"}, {"slug": "sniper-shot", "title": "Sniper Shot"}, {"slug": "sniper-v2", "title": "Sniper v2"}, {"slug": "soccer-2026", "title": "Soccer 2026!"}, {"slug": "spider-boll", "title": "Spider-Boll"}, {"slug": "steal-a-brainrot", "title": "Steal a Brainrot"}, {"slug": "stick-war", "title": "Stick War"}, {"slug": "stickfun", "title": "Stickfun"}, {"slug": "super-knife", "title": "Super knife"}, {"slug": "supermarket-simulator", "title": "Supermarket Simulator"}, {"slug": "taco-stand", "title": "Taco Stand"}, {"slug": "tall-io", "title": "Tall.io"}, {"slug": "tap-goal", "title": "Tap Goal"}, {"slug": "the-baby-in-yellow", "title": "The Baby in Yellow"}, {"slug": "they-are-coming", "title": "They Are Coming"}, {"slug": "time-shooter-3-swat", "title": "Time Shooter 3: SWAT"}, {"slug": "trace-puzzle", "title": "Trace Puzzle"}, {"slug": "tram-simulator", "title": "Tram Simulator"}, {"slug": "truck-simulator", "title": "Truck Simulator"}, {"slug": "tsunami-brainrots", "title": "Tsunami Brainrots"}, {"slug": "turn-the-road", "title": "Turn the Road"}, {"slug": "ultrapin", "title": "Ultrakill"}, {"slug": "vortex-tunnel", "title": "Vortex Tunnel"}, {"slug": "wall-crusher", "title": "Wall Crusher"}, {"slug": "wave-3d", "title": "Wave 3D"}, {"slug": "your-life-simulator", "title": "Your Life Simulator"}, {"slug": "zero-to-millionaire", "title": "Zero to Millionaire!"}, {"slug": "zomblox", "title": "Zomblox"}]
+[
+  {
+    "slug": "10-minutes-till-dawn",
+    "title": "10 Minutes Till Dawn",
+    "repo": "D3ch/hell",
+    "path": "Games/10-minutes-till-dawn"
+  },
+  {
+    "slug": "1v1lol",
+    "title": "1v1.LOL",
+    "repo": "D3ch/hell",
+    "path": "Games/1v1lol"
+  },
+  {
+    "slug": "2048",
+    "title": "2048",
+    "repo": "D3ch/hell",
+    "path": "Games/2048"
+  },
+  {
+    "slug": "3dash-level-editor",
+    "title": "3dash level editor"
+  },
+  {
+    "slug": "456-challenge",
+    "title": "456 Challenge"
+  },
+  {
+    "slug": "67-clicker",
+    "title": "67 Clicker"
+  },
+  {
+    "slug": "99-nights-in-the-forest",
+    "title": "99 Nights in the Forest"
+  },
+  {
+    "slug": "99-nights-online",
+    "title": "99 Nights Online"
+  },
+  {
+    "slug": "adarkroom",
+    "title": "A Dark Room",
+    "repo": "D3ch/hell",
+    "path": "Games/adarkroom"
+  },
+  {
+    "slug": "achievementunlocked",
+    "title": "Achievement Unlocked",
+    "repo": "D3ch/hell",
+    "path": "Games/achievementunlocked"
+  },
+  {
+    "slug": "adventure-drivers",
+    "title": "Adventure Drivers",
+    "repo": "D3ch/hell",
+    "path": "Games/adventure-drivers"
+  },
+  {
+    "slug": "angrybirds",
+    "title": "Angry Birds",
+    "repo": "D3ch/hell",
+    "path": "Games/angrybirds"
+  },
+  {
+    "slug": "aquapark-slides",
+    "title": "Aquapark Slides",
+    "repo": "D3ch/hell",
+    "path": "Games/aquapark-slides"
+  },
+  {
+    "slug": "archers",
+    "title": "Archers"
+  },
+  {
+    "slug": "archers-heroes",
+    "title": "Archers Heroes"
+  },
+  {
+    "slug": "awesometanks2",
+    "title": "Awesome Tanks 2",
+    "repo": "D3ch/hell",
+    "path": "Games/awesometanks2"
+  },
+  {
+    "slug": "b-strs",
+    "title": "B. STRS"
+  },
+  {
+    "slug": "backrooms",
+    "title": "Backrooms",
+    "repo": "D3ch/hell",
+    "path": "Games/backrooms"
+  },
+  {
+    "slug": "bacon-may-die",
+    "title": "Bacon May Die",
+    "repo": "D3ch/hell",
+    "path": "Games/bacon-may-die"
+  },
+  {
+    "slug": "bad-flesh",
+    "title": "Bad Flesh",
+    "repo": "D3ch/hell",
+    "path": "Games/bad-flesh"
+  },
+  {
+    "slug": "bad-ice-cream",
+    "title": "Bad Ice Cream",
+    "repo": "D3ch/hell",
+    "path": "Games/bad-ice-cream"
+  },
+  {
+    "slug": "bad-ice-cream-2",
+    "title": "Bad Ice Cream 2",
+    "repo": "D3ch/hell",
+    "path": "Games/bad-ice-cream-2"
+  },
+  {
+    "slug": "bad-ice-cream-3",
+    "title": "Bad Ice Cream 3",
+    "repo": "D3ch/hell",
+    "path": "Games/bad-ice-cream-3"
+  },
+  {
+    "slug": "bad-time-simulator",
+    "title": "Bad Time Simulator"
+  },
+  {
+    "slug": "baldis-basics",
+    "title": "Baldi's Basics",
+    "repo": "D3ch/hell",
+    "path": "Games/baldis-basics"
+  },
+  {
+    "slug": "bank-breakout-2",
+    "title": "Bank Breakout 2"
+  },
+  {
+    "slug": "basket-bros",
+    "title": "Basket Bros"
+  },
+  {
+    "slug": "basketball-physics",
+    "title": "Basketball Physics"
+  },
+  {
+    "slug": "basketbros-io",
+    "title": "BasketBros.io",
+    "repo": "D3ch/hell",
+    "path": "Games/basketbros-io"
+  },
+  {
+    "slug": "battle-football",
+    "title": "Battle Football"
+  },
+  {
+    "slug": "bitlife",
+    "title": "BitLife",
+    "repo": "D3ch/hell",
+    "path": "Games/bitlife"
+  },
+  {
+    "slug": "blob-eater",
+    "title": "Blob Eater"
+  },
+  {
+    "slug": "block-blast",
+    "title": "Block Blast!"
+  },
+  {
+    "slug": "bloonstd",
+    "title": "Bloons TD",
+    "repo": "D3ch/hell",
+    "path": "Games/bloonstd"
+  },
+  {
+    "slug": "bloonstd2",
+    "title": "Bloons TD 2",
+    "repo": "D3ch/hell",
+    "path": "Games/bloonstd2"
+  },
+  {
+    "slug": "bloxors",
+    "title": "Bloxors",
+    "repo": "D3ch/hell",
+    "path": "Games/bloxors"
+  },
+  {
+    "slug": "bobtherobber2",
+    "title": "Bob the Robber 2",
+    "repo": "D3ch/hell",
+    "path": "Games/bobtherobber2"
+  },
+  {
+    "slug": "bottle-flip-3d",
+    "title": "Bottle Flip 3D",
+    "repo": "D3ch/hell",
+    "path": "Games/bottle-flip-3d"
+  },
+  {
+    "slug": "brainrot-online",
+    "title": "Brainrot Online"
+  },
+  {
+    "slug": "break-it-all",
+    "title": "Break It All"
+  },
+  {
+    "slug": "breakingthebank",
+    "title": "Breaking the Bank",
+    "repo": "D3ch/hell",
+    "path": "Games/breakingthebank"
+  },
+  {
+    "slug": "build-an-army",
+    "title": "Build an Army"
+  },
+  {
+    "slug": "burger-and-frights",
+    "title": "Burger and Frights",
+    "repo": "D3ch/hell",
+    "path": "Games/burger-and-frights"
+  },
+  {
+    "slug": "bus-simulator",
+    "title": "Bus Simulator"
+  },
+  {
+    "slug": "call-of-battle",
+    "title": "Call of Battle"
+  },
+  {
+    "slug": "cannon-basketball-4",
+    "title": "Cannon Basketball 4",
+    "repo": "D3ch/hell",
+    "path": "Games/cannon-basketball-4"
+  },
+  {
+    "slug": "car-vs-police",
+    "title": "Car vs Police!"
+  },
+  {
+    "slug": "cars-simulator",
+    "title": "Cars Simulator",
+    "repo": "D3ch/hell",
+    "path": "Games/cars-simulator"
+  },
+  {
+    "slug": "cart-ride",
+    "title": "Cart Ride"
+  },
+  {
+    "slug": "case-battle",
+    "title": "Case-Battle"
+  },
+  {
+    "slug": "cell-machine",
+    "title": "Cell Machine",
+    "repo": "D3ch/hell",
+    "path": "Games/cell-machine"
+  },
+  {
+    "slug": "chainsaw-dance",
+    "title": "Chainsaw Dance",
+    "repo": "D3ch/hell",
+    "path": "Games/chainsaw-dance"
+  },
+  {
+    "slug": "cheese-chompers",
+    "title": "Cheese Chompers"
+  },
+  {
+    "slug": "chicken",
+    "title": "Chicken"
+  },
+  {
+    "slug": "chicken-royale",
+    "title": "Chicken Royale"
+  },
+  {
+    "slug": "chill-radio",
+    "title": "Chill Radio",
+    "repo": "D3ch/hell",
+    "path": "Games/chill-radio"
+  },
+  {
+    "slug": "chrome-dino",
+    "title": "Chrome Dino",
+    "repo": "D3ch/hell",
+    "path": "Games/chrome-dino"
+  },
+  {
+    "slug": "clash",
+    "title": "Clash"
+  },
+  {
+    "slug": "classric-baldis-basics",
+    "title": "Classric Baldi's Basics"
+  },
+  {
+    "slug": "classroom-center",
+    "title": "Classroom Center"
+  },
+  {
+    "slug": "clicker-heroes",
+    "title": "Clicker Heroes",
+    "repo": "D3ch/hell",
+    "path": "Games/clicker-heroes"
+  },
+  {
+    "slug": "climb-hard",
+    "title": "Climb Hard"
+  },
+  {
+    "slug": "cluster-rush",
+    "title": "Cluster Rush"
+  },
+  {
+    "slug": "color-puzzle",
+    "title": "Color Puzzle"
+  },
+  {
+    "slug": "cookie-clicker",
+    "title": "Cookie Clicker"
+  },
+  {
+    "slug": "crazy-crash-landing",
+    "title": "Crazy Crash Landing"
+  },
+  {
+    "slug": "crossyroad",
+    "title": "Crossy Road",
+    "repo": "D3ch/hell",
+    "path": "Games/crossyroad"
+  },
+  {
+    "slug": "cs-1-6",
+    "title": "CS 1.6"
+  },
+  {
+    "slug": "cs-2-surf",
+    "title": "CS 2 Surf"
+  },
+  {
+    "slug": "csgo-clicker",
+    "title": "CSGO Clicker",
+    "repo": "D3ch/hell",
+    "path": "Games/csgo-clicker"
+  },
+  {
+    "slug": "ctr",
+    "title": "Cut the Rope",
+    "repo": "D3ch/hell",
+    "path": "Games/ctr"
+  },
+  {
+    "slug": "cuttherope-timetravel",
+    "title": "Cut the Rope: Time Travel",
+    "repo": "D3ch/hell",
+    "path": "Games/cuttherope-Timetravel"
+  },
+  {
+    "slug": "dash-io",
+    "title": "Dash.io"
+  },
+  {
+    "slug": "dead-trigger-2",
+    "title": "Dead Trigger 2",
+    "repo": "D3ch/hell",
+    "path": "Games/dead-trigger-2"
+  },
+  {
+    "slug": "death-run-3d",
+    "title": "Death Run 3D",
+    "repo": "D3ch/hell",
+    "path": "Games/death-run-3d"
+  },
+  {
+    "slug": "deepest-sword",
+    "title": "Deepest Sword",
+    "repo": "D3ch/hell",
+    "path": "Games/deepest-sword"
+  },
+  {
+    "slug": "defend-the-tank",
+    "title": "Defend The Tank",
+    "repo": "D3ch/hell",
+    "path": "Games/defend-the-tank"
+  },
+  {
+    "slug": "diep-io",
+    "title": "Diep io"
+  },
+  {
+    "slug": "dig-out-of-prison",
+    "title": "Dig out of Prison"
+  },
+  {
+    "slug": "doblox",
+    "title": "Doblox"
+  },
+  {
+    "slug": "doblox-2",
+    "title": "Doblox 2"
+  },
+  {
+    "slug": "dogeminer",
+    "title": "DogeMiner",
+    "repo": "D3ch/hell",
+    "path": "Games/DogeMiner"
+  },
+  {
+    "slug": "doodle-jump",
+    "title": "Doodle Jump",
+    "repo": "D3ch/hell",
+    "path": "Games/doodle-jump"
+  },
+  {
+    "slug": "doomori",
+    "title": "Doomori",
+    "repo": "D3ch/hell",
+    "path": "Games/DOOMORI"
+  },
+  {
+    "slug": "drift-hunters",
+    "title": "Drift Hunters",
+    "repo": "D3ch/hell",
+    "path": "Games/drift-hunters"
+  },
+  {
+    "slug": "drift-ru",
+    "title": "Drift RU"
+  },
+  {
+    "slug": "drive-mad",
+    "title": "Drive Mad",
+    "repo": "D3ch/hell",
+    "path": "Games/drive-mad"
+  },
+  {
+    "slug": "ducklife1",
+    "title": "Duck Life",
+    "repo": "D3ch/hell",
+    "path": "Games/ducklife1"
+  },
+  {
+    "slug": "ducklife2",
+    "title": "Duck Life 2",
+    "repo": "D3ch/hell",
+    "path": "Games/ducklife2"
+  },
+  {
+    "slug": "ducklife3",
+    "title": "Duck Life 3",
+    "repo": "D3ch/hell",
+    "path": "Games/ducklife3"
+  },
+  {
+    "slug": "dune-dash",
+    "title": "Dune Dash"
+  },
+  {
+    "slug": "earntodie",
+    "title": "Earn to Die",
+    "repo": "D3ch/hell",
+    "path": "Games/earntodie"
+  },
+  {
+    "slug": "earthtaken3",
+    "title": "Earth Taken 3",
+    "repo": "D3ch/hell",
+    "path": "Games/earthtaken3"
+  },
+  {
+    "slug": "elasticman",
+    "title": "Elasticman",
+    "repo": "D3ch/hell",
+    "path": "Games/elasticman"
+  },
+  {
+    "slug": "elytra-coming",
+    "title": "Elytra Coming!"
+  },
+  {
+    "slug": "escape-school",
+    "title": "Escape School"
+  },
+  {
+    "slug": "evil-glitch",
+    "title": "Evil Glitch",
+    "repo": "D3ch/hell",
+    "path": "Games/evil-glitch"
+  },
+  {
+    "slug": "extreme-battle-g",
+    "title": "Extreme Battle.G"
+  },
+  {
+    "slug": "fast-runner",
+    "title": "Fast Runner"
+  },
+  {
+    "slug": "fearthespotlight",
+    "title": "Fear the Spotlight",
+    "repo": "D3ch/hell",
+    "path": "Games/fearthespotlight"
+  },
+  {
+    "slug": "fireboy-and-watergirl-2",
+    "title": "Fireboy and Watergirl 2",
+    "repo": "D3ch/hell",
+    "path": "Games/fireboy-and-watergirl-2"
+  },
+  {
+    "slug": "fireboywatergirlforesttemple",
+    "title": "Fireboy and Watergirl: Forest Temple",
+    "repo": "D3ch/hell",
+    "path": "Games/fireboywatergirlforesttemple"
+  },
+  {
+    "slug": "five-nights-at-candys-2",
+    "title": "Five Nights at Candy's 2"
+  },
+  {
+    "slug": "fnaf3",
+    "title": "Five Nights at Freddy's 3",
+    "repo": "D3ch/hell",
+    "path": "Games/fnaf3"
+  },
+  {
+    "slug": "fnaw",
+    "title": "Five Nights at Wario's",
+    "repo": "D3ch/hell",
+    "path": "Games/fnaw"
+  },
+  {
+    "slug": "webgl-fluid-simulation",
+    "title": "Fluid Simulation",
+    "repo": "D3ch/hell",
+    "path": "Games/webgl-fluid-simulation"
+  },
+  {
+    "slug": "fnf-3d",
+    "title": "FNF 3D"
+  },
+  {
+    "slug": "fnf-shooter",
+    "title": "FNF Shooter"
+  },
+  {
+    "slug": "football-blast",
+    "title": "Football Blast"
+  },
+  {
+    "slug": "football-bros",
+    "title": "Football Bros"
+  },
+  {
+    "slug": "forest-survival",
+    "title": "Forest Survival"
+  },
+  {
+    "slug": "fortzonna",
+    "title": "Fortzonna"
+  },
+  {
+    "slug": "fragzone",
+    "title": "Fragzone"
+  },
+  {
+    "slug": "from-rust-to-ash",
+    "title": "From Rust to Ash"
+  },
+  {
+    "slug": "fruitninja",
+    "title": "Fruit Ninja",
+    "repo": "D3ch/hell",
+    "path": "Games/fruitninja"
+  },
+  {
+    "slug": "funny-shooter2",
+    "title": "Funny Shooter 2",
+    "repo": "D3ch/hell",
+    "path": "Games/funny-shooter2"
+  },
+  {
+    "slug": "getaway-shootout",
+    "title": "Getaway Shootout",
+    "repo": "D3ch/hell",
+    "path": "Games/getaway-shootout"
+  },
+  {
+    "slug": "gimme-the-airpod",
+    "title": "Gimme the Airpod",
+    "repo": "D3ch/hell",
+    "path": "Games/gimme-the-airpod"
+  },
+  {
+    "slug": "renny",
+    "title": "Granny"
+  },
+  {
+    "slug": "granny-2",
+    "title": "Granny 2"
+  },
+  {
+    "slug": "granny-3",
+    "title": "Granny 3"
+  },
+  {
+    "slug": "granny-creepy-house",
+    "title": "Granny Creepy House"
+  },
+  {
+    "slug": "granny-nightmare",
+    "title": "Granny Nightmare"
+  },
+  {
+    "slug": "granny-online",
+    "title": "Granny Online"
+  },
+  {
+    "slug": "granny-vs-the-baby-in-yellow",
+    "title": "Granny vs The Baby in Yellow"
+  },
+  {
+    "slug": "grow-a-garden",
+    "title": "Grow a garden"
+  },
+  {
+    "slug": "grumace",
+    "title": "Grumace",
+    "repo": "D3ch/hell",
+    "path": "Games/Grumace"
+  },
+  {
+    "slug": "gta",
+    "title": "Gta"
+  },
+  {
+    "slug": "gta-mods",
+    "title": "Gta Mods"
+  },
+  {
+    "slug": "gun-master",
+    "title": "Gun Master",
+    "repo": "D3ch/hell",
+    "path": "Games/gun-master"
+  },
+  {
+    "slug": "gunmayhem1",
+    "title": "Gun Mayhem",
+    "repo": "D3ch/hell",
+    "path": "Games/gunmayhem1"
+  },
+  {
+    "slug": "gunmayhem2",
+    "title": "Gun Mayhem 2",
+    "repo": "D3ch/hell",
+    "path": "Games/gunmayhem2"
+  },
+  {
+    "slug": "gunspinn",
+    "title": "Gun Spin",
+    "repo": "D3ch/hell",
+    "path": "Games/gunspinn"
+  },
+  {
+    "slug": "hackertype",
+    "title": "Hacker Typer",
+    "repo": "D3ch/hell",
+    "path": "Games/hackertype"
+  },
+  {
+    "slug": "hexgl",
+    "title": "HexGL",
+    "repo": "D3ch/hell",
+    "path": "Games/HexGL"
+  },
+  {
+    "slug": "hole-battle",
+    "title": "Hole Battle"
+  },
+  {
+    "slug": "hole-io-com",
+    "title": "Hole.io",
+    "repo": "D3ch/hell",
+    "path": "Games/hole-io.com"
+  },
+  {
+    "slug": "horde-killer-you-vs-100",
+    "title": "Horde Killer: You vs 100",
+    "repo": "D3ch/hell",
+    "path": "Games/Horde-Killer-You-vs-100"
+  },
+  {
+    "slug": "hungryl",
+    "title": "Hungry Light",
+    "repo": "D3ch/hell",
+    "path": "Games/HungryL"
+  },
+  {
+    "slug": "ice-dodo",
+    "title": "Ice Dodo"
+  },
+  {
+    "slug": "idle-shark",
+    "title": "Idle Shark",
+    "repo": "D3ch/hell",
+    "path": "Games/idle-shark"
+  },
+  {
+    "slug": "jetpack-joyride",
+    "title": "Jetpack Joyride",
+    "repo": "D3ch/hell",
+    "path": "Games/jetpack-joyride"
+  },
+  {
+    "slug": "just-one-boss",
+    "title": "Just One Boss",
+    "repo": "D3ch/hell",
+    "path": "Games/just-one-boss"
+  },
+  {
+    "slug": "just-fall",
+    "title": "JustFall.lol",
+    "repo": "D3ch/hell",
+    "path": "Games/just-fall"
+  },
+  {
+    "slug": "kart-bros",
+    "title": "Kart Bros"
+  },
+  {
+    "slug": "katnap-survival",
+    "title": "Katnap Survival"
+  },
+  {
+    "slug": "keyboard-escape",
+    "title": "Keyboard Escape"
+  },
+  {
+    "slug": "krunker",
+    "title": "Krunker.io",
+    "repo": "D3ch/hell",
+    "path": "Games/krunker"
+  },
+  {
+    "slug": "ks2-teams",
+    "title": "Ks2 Teams"
+  },
+  {
+    "slug": "learntofly",
+    "title": "Learn to Fly",
+    "repo": "D3ch/hell",
+    "path": "Games/learntofly"
+  },
+  {
+    "slug": "learntofly2",
+    "title": "Learn to Fly 2",
+    "repo": "D3ch/hell",
+    "path": "Games/learntofly2"
+  },
+  {
+    "slug": "level-2",
+    "title": "level 2"
+  },
+  {
+    "slug": "lobby-battle",
+    "title": "Lobby Battle"
+  },
+  {
+    "slug": "madalin-stunt-cars-3",
+    "title": "Madalin Stunt Cars 3",
+    "repo": "D3ch/hell",
+    "path": "Games/madalin-stunt-cars-3"
+  },
+  {
+    "slug": "mario",
+    "title": "Mario",
+    "repo": "D3ch/hell",
+    "path": "Games/mario"
+  },
+  {
+    "slug": "melon-playground",
+    "title": "Melon Playground"
+  },
+  {
+    "slug": "minecraftbeta",
+    "title": "Minecraft Classic",
+    "repo": "D3ch/hell",
+    "path": "Games/minecraftbeta"
+  },
+  {
+    "slug": "mini-zombie-shooters",
+    "title": "Mini Zombie Shooters",
+    "repo": "D3ch/hell",
+    "path": "Games/mini-zombie-shooters"
+  },
+  {
+    "slug": "monkey-mart",
+    "title": "Monkey Mart",
+    "repo": "D3ch/hell",
+    "path": "Games/monkey-mart"
+  },
+  {
+    "slug": "moto-x3m",
+    "title": "Moto X3M",
+    "repo": "D3ch/hell",
+    "path": "Games/Moto-X3M"
+  },
+  {
+    "slug": "motox3m2",
+    "title": "Moto X3M 2",
+    "repo": "D3ch/hell",
+    "path": "Games/motox3m2"
+  },
+  {
+    "slug": "motox3m-pool",
+    "title": "Moto X3M Pool Party",
+    "repo": "D3ch/hell",
+    "path": "Games/motox3m-pool"
+  },
+  {
+    "slug": "motox3m-spooky",
+    "title": "Moto X3M Spooky Land",
+    "repo": "D3ch/hell",
+    "path": "Games/motox3m-spooky"
+  },
+  {
+    "slug": "motox3m-winter",
+    "title": "Moto X3M Winter",
+    "repo": "D3ch/hell",
+    "path": "Games/motox3m-winter"
+  },
+  {
+    "slug": "mr-bullet",
+    "title": "Mr Bullet",
+    "repo": "D3ch/hell",
+    "path": "Games/mr-bullet"
+  },
+  {
+    "slug": "mr-dude",
+    "title": "Mr.Dude"
+  },
+  {
+    "slug": "n-gon",
+    "title": "N-gon"
+  },
+  {
+    "slug": "ninja-parkour",
+    "title": "Ninja Parkour"
+  },
+  {
+    "slug": "noobik-swing",
+    "title": "Noobik Swing"
+  },
+  {
+    "slug": "obby",
+    "title": "Obby"
+  },
+  {
+    "slug": "obby-99-will-lose",
+    "title": "Obby %99 will lose"
+  },
+  {
+    "slug": "obby-ambot",
+    "title": "Obby A!mBOT"
+  },
+  {
+    "slug": "obby-faster",
+    "title": "Obby Faster"
+  },
+  {
+    "slug": "obby-swing-for-brainrots",
+    "title": "Obby: Swing for brainrots"
+  },
+  {
+    "slug": "onaf",
+    "title": "One Night at Flumpty's",
+    "repo": "D3ch/hell",
+    "path": "Games/onaf"
+  },
+  {
+    "slug": "only-up",
+    "title": "Only Up!"
+  },
+  {
+    "slug": "ovo",
+    "title": "OvO"
+  },
+  {
+    "slug": "ovo2",
+    "title": "OvO 2",
+    "repo": "D3ch/hell",
+    "path": "Games/ovo2"
+  },
+  {
+    "slug": "pandemic2",
+    "title": "Pandemic 2",
+    "repo": "D3ch/hell",
+    "path": "Games/pandemic2"
+  },
+  {
+    "slug": "paper-io-2",
+    "title": "Paper.io 2"
+  },
+  {
+    "slug": "particleclicker",
+    "title": "Particle Clicker",
+    "repo": "D3ch/hell",
+    "path": "Games/particleclicker"
+  },
+  {
+    "slug": "picnic-with-granny",
+    "title": "Picnic with Granny"
+  },
+  {
+    "slug": "pixel-gun",
+    "title": "Pixel Gun"
+  },
+  {
+    "slug": "pixelgun",
+    "title": "Pixel Gun",
+    "repo": "D3ch/hell",
+    "path": "Games/pixelgun"
+  },
+  {
+    "slug": "pvz1",
+    "title": "Plants vs Zombies",
+    "repo": "D3ch/hell",
+    "path": "Games/pvz1"
+  },
+  {
+    "slug": "push-the-square",
+    "title": "Push the Square",
+    "repo": "D3ch/hell",
+    "path": "Games/push-the-square"
+  },
+  {
+    "slug": "survival-race",
+    "title": "Race"
+  },
+  {
+    "slug": "race-2",
+    "title": "Race 2"
+  },
+  {
+    "slug": "rainbow-tower",
+    "title": "Rainbow Tower"
+  },
+  {
+    "slug": "real-kart",
+    "title": "Real Kart"
+  },
+  {
+    "slug": "real-pool-3d",
+    "title": "Real Pool 3D"
+  },
+  {
+    "slug": "realistic-car-crash",
+    "title": "Realistic Car Crash"
+  },
+  {
+    "slug": "red-sniper",
+    "title": "Red Sniper"
+  },
+  {
+    "slug": "red-vs-blue",
+    "title": "Red vs Blue"
+  },
+  {
+    "slug": "red-vs-blue-3",
+    "title": "Red vs Blue - 3"
+  },
+  {
+    "slug": "red-vs-blue-2",
+    "title": "Red vs Blue 2"
+  },
+  {
+    "slug": "retro",
+    "title": "Retro Bowl",
+    "repo": "D3ch/hell",
+    "path": "Games/retro"
+  },
+  {
+    "slug": "retro-hacked",
+    "title": "Retro Bowl (Hacked)",
+    "repo": "D3ch/hell",
+    "path": "Games/retro-hacked"
+  },
+  {
+    "slug": "riddleschool",
+    "title": "Riddle School",
+    "repo": "D3ch/hell",
+    "path": "Games/riddleschool"
+  },
+  {
+    "slug": "riddleschool2",
+    "title": "Riddle School 2",
+    "repo": "D3ch/hell",
+    "path": "Games/riddleschool2"
+  },
+  {
+    "slug": "riddleschool4",
+    "title": "Riddle School 4",
+    "repo": "D3ch/hell",
+    "path": "Games/riddleschool4"
+  },
+  {
+    "slug": "riddleschool5",
+    "title": "Riddle School 5",
+    "repo": "D3ch/hell",
+    "path": "Games/riddleschool5"
+  },
+  {
+    "slug": "riddletransfer2",
+    "title": "Riddle Transfer 2",
+    "repo": "D3ch/hell",
+    "path": "Games/riddletransfer2"
+  },
+  {
+    "slug": "robby-blocks",
+    "title": "Robby Blocks"
+  },
+  {
+    "slug": "rocket-league",
+    "title": "Rocket League",
+    "repo": "D3ch/hell",
+    "path": "Games/Rocket-League"
+  },
+  {
+    "slug": "rocketgoal-io",
+    "title": "RocketGoal.io"
+  },
+  {
+    "slug": "run",
+    "title": "Run",
+    "repo": "D3ch/hell",
+    "path": "Games/run"
+  },
+  {
+    "slug": "run2",
+    "title": "Run 2",
+    "repo": "D3ch/hell",
+    "path": "Games/run2"
+  },
+  {
+    "slug": "run3",
+    "title": "Run 3",
+    "repo": "D3ch/hell",
+    "path": "Games/run3"
+  },
+  {
+    "slug": "sandbox",
+    "title": "Sandbox"
+  },
+  {
+    "slug": "santy",
+    "title": "Santy",
+    "repo": "D3ch/hell",
+    "path": "Games/santy"
+  },
+  {
+    "slug": "santy-is-home",
+    "title": "Santy is Home"
+  },
+  {
+    "slug": "scary-shawarma-kiosk",
+    "title": "Scary Shawarma Kiosk"
+  },
+  {
+    "slug": "schoolboy-escape",
+    "title": "Schoolboy Escape"
+  },
+  {
+    "slug": "shrek-escape-from-the-swamp",
+    "title": "Shrek ESCAPE from the Swamp"
+  },
+  {
+    "slug": "slope",
+    "title": "Slope",
+    "repo": "D3ch/hell",
+    "path": "Games/slope"
+  },
+  {
+    "slug": "slope-2",
+    "title": "Slope 2",
+    "repo": "D3ch/hell",
+    "path": "Games/slope-2"
+  },
+  {
+    "slug": "smallworldcup",
+    "title": "Small World Cup",
+    "repo": "D3ch/hell",
+    "path": "Games/smallworldcup"
+  },
+  {
+    "slug": "smashkarts-main",
+    "title": "Smash Karts",
+    "repo": "D3ch/hell",
+    "path": "Games/smashkarts-main"
+  },
+  {
+    "slug": "sniper-shot",
+    "title": "Sniper Shot"
+  },
+  {
+    "slug": "sniper-v2",
+    "title": "Sniper v2"
+  },
+  {
+    "slug": "soccer-2026",
+    "title": "Soccer 2026!"
+  },
+  {
+    "slug": "soccerheads",
+    "title": "Soccer Heads",
+    "repo": "D3ch/hell",
+    "path": "Games/SoccerHeads"
+  },
+  {
+    "slug": "sound-effects",
+    "title": "Sound Effects"
+  },
+  {
+    "slug": "speed-per-click",
+    "title": "Speed per Click"
+  },
+  {
+    "slug": "spider-boll",
+    "title": "Spider-Boll"
+  },
+  {
+    "slug": "stackball",
+    "title": "Stack Ball",
+    "repo": "D3ch/hell",
+    "path": "Games/stackball"
+  },
+  {
+    "slug": "starve-io",
+    "title": "Starve.io",
+    "repo": "D3ch/hell",
+    "path": "Games/starve.io"
+  },
+  {
+    "slug": "steal-a-brainrot",
+    "title": "Steal a Brainrot"
+  },
+  {
+    "slug": "stealingthediamond",
+    "title": "Stealing the Diamond",
+    "repo": "D3ch/hell",
+    "path": "Games/stealingthediamond"
+  },
+  {
+    "slug": "stick-war",
+    "title": "Stick War"
+  },
+  {
+    "slug": "stickfun",
+    "title": "Stickfun"
+  },
+  {
+    "slug": "stickman-archer-adventure",
+    "title": "Stickman Archer",
+    "repo": "D3ch/hell",
+    "path": "Games/stickman-archer-adventure"
+  },
+  {
+    "slug": "stickman-hook",
+    "title": "Stickman Hook",
+    "repo": "D3ch/hell",
+    "path": "Games/stickman-hook"
+  },
+  {
+    "slug": "subway-surfer-beijing",
+    "title": "Subway Surfers: Beijing",
+    "repo": "D3ch/hell",
+    "path": "Games/Subway-Surfer-Beijing"
+  },
+  {
+    "slug": "subwaysurfers-sf",
+    "title": "Subway Surfers: San Francisco",
+    "repo": "D3ch/hell",
+    "path": "Games/subwaysurfers-sf"
+  },
+  {
+    "slug": "super-knife",
+    "title": "Super knife"
+  },
+  {
+    "slug": "superhot",
+    "title": "SUPERHOT",
+    "repo": "D3ch/hell",
+    "path": "Games/superhot"
+  },
+  {
+    "slug": "supermarket-simulator",
+    "title": "Supermarket Simulator"
+  },
+  {
+    "slug": "surviv",
+    "title": "Surviv.io",
+    "repo": "D3ch/hell",
+    "path": "Games/surviv"
+  },
+  {
+    "slug": "taco-stand",
+    "title": "Taco Stand"
+  },
+  {
+    "slug": "tag",
+    "title": "TAG"
+  },
+  {
+    "slug": "tall-io",
+    "title": "Tall.io"
+  },
+  {
+    "slug": "tank-flow",
+    "title": "Tank Flow"
+  },
+  {
+    "slug": "tanuki-sunset",
+    "title": "Tanuki Sunset",
+    "repo": "D3ch/hell",
+    "path": "Games/tanuki-sunset"
+  },
+  {
+    "slug": "tap-goal",
+    "title": "Tap Goal"
+  },
+  {
+    "slug": "temple-run-2",
+    "title": "Temple Run 2",
+    "repo": "D3ch/hell",
+    "path": "Games/temple-run-2"
+  },
+  {
+    "slug": "territorial-io",
+    "title": "Territorial.io",
+    "repo": "D3ch/hell",
+    "path": "Games/territorial.io"
+  },
+  {
+    "slug": "the-baby-in-yellow",
+    "title": "The Baby in Yellow"
+  },
+  {
+    "slug": "theimpossiblequiz",
+    "title": "The Impossible Quiz",
+    "repo": "D3ch/hell",
+    "path": "Games/theimpossiblequiz"
+  },
+  {
+    "slug": "theimpossiblequiz2",
+    "title": "The Impossible Quiz 2",
+    "repo": "D3ch/hell",
+    "path": "Games/theimpossiblequiz2"
+  },
+  {
+    "slug": "they-are-coming",
+    "title": "They Are Coming"
+  },
+  {
+    "slug": "thisistheonlylevel",
+    "title": "This Is the Only Level",
+    "repo": "D3ch/hell",
+    "path": "Games/thisistheonlylevel"
+  },
+  {
+    "slug": "time-shooter-2",
+    "title": "Time Shooter 2",
+    "repo": "D3ch/hell",
+    "path": "Games/time-shooter-2"
+  },
+  {
+    "slug": "time-shooter-3-swat",
+    "title": "Time Shooter 3: SWAT"
+  },
+  {
+    "slug": "trace-puzzle",
+    "title": "Trace Puzzle"
+  },
+  {
+    "slug": "trainride",
+    "title": "Train Ride",
+    "repo": "D3ch/hell",
+    "path": "Games/trainride"
+  },
+  {
+    "slug": "tram-simulator",
+    "title": "Tram Simulator"
+  },
+  {
+    "slug": "truck-simulator",
+    "title": "Truck Simulator"
+  },
+  {
+    "slug": "tsunami-brainrots",
+    "title": "Tsunami Brainrots"
+  },
+  {
+    "slug": "turn-the-road",
+    "title": "Turn the Road"
+  },
+  {
+    "slug": "ultrapin",
+    "title": "Ultrakill"
+  },
+  {
+    "slug": "vex3",
+    "title": "Vex 3",
+    "repo": "D3ch/hell",
+    "path": "Games/vex3"
+  },
+  {
+    "slug": "vex4",
+    "title": "Vex 4",
+    "repo": "D3ch/hell",
+    "path": "Games/vex4"
+  },
+  {
+    "slug": "vex5",
+    "title": "Vex 5",
+    "repo": "D3ch/hell",
+    "path": "Games/vex5"
+  },
+  {
+    "slug": "vex6",
+    "title": "Vex 6",
+    "repo": "D3ch/hell",
+    "path": "Games/vex6"
+  },
+  {
+    "slug": "vex7",
+    "title": "Vex 7",
+    "repo": "D3ch/hell",
+    "path": "Games/vex7"
+  },
+  {
+    "slug": "vortex-tunnel",
+    "title": "Vortex Tunnel"
+  },
+  {
+    "slug": "wall-crusher",
+    "title": "Wall Crusher"
+  },
+  {
+    "slug": "war-the-knights",
+    "title": "War the Knights"
+  },
+  {
+    "slug": "wave-3d",
+    "title": "Wave 3D"
+  },
+  {
+    "slug": "westle-bros",
+    "title": "Westle Bros"
+  },
+  {
+    "slug": "worlds-hardest-game",
+    "title": "World's Hardest Game",
+    "repo": "D3ch/hell",
+    "path": "Games/worlds-hardest-game"
+  },
+  {
+    "slug": "worlds-hardest-game-2",
+    "title": "World's Hardest Game 2",
+    "repo": "D3ch/hell",
+    "path": "Games/worlds-hardest-game-2"
+  },
+  {
+    "slug": "youarejeffbezos",
+    "title": "You Are Jeff Bezos",
+    "repo": "D3ch/hell",
+    "path": "Games/youarejeffbezos"
+  },
+  {
+    "slug": "your-life-simulator",
+    "title": "Your Life Simulator"
+  },
+  {
+    "slug": "zero-to-millionaire",
+    "title": "Zero to Millionaire!"
+  },
+  {
+    "slug": "zomblox",
+    "title": "Zomblox"
+  },
+  {
+    "slug": "zombs-royale",
+    "title": "ZombsRoyale.io",
+    "repo": "D3ch/hell",
+    "path": "Games/zombs-royale"
+  }
+]
